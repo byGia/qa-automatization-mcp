@@ -48,7 +48,7 @@
 				"properties": {
 					"isperson": {
 						"type": "string",
-						"description": "Siempre 'F', esto para indicar que es una empresa"
+						"description": "Si isperson = 'F' → companyname es obligatorio, si isperson = 'T' → firstname y lastname son obligatorios"
 					},
 					"firstname": {
 						"type": "string",
@@ -88,7 +88,15 @@
 					},
 					"custentity_l54_tipo_contribuyente": {
 						"type": "number",
-						"description": "Tipo de contribuyente ID (Consumidor Final = 1)"
+						"description": "Tipo de contribuyente IVA ID , tiene ID en el rango del 1 al 10 dependiendo del tipo de contribuyente IVA"
+					},
+					"custentity_l54_tipo_contribuyente_iibb": {
+						"type": "number",
+						"description": "Tipo de contribuyente IBB ID, tiene ID en el rango del 1 al 7 dependiendo del tipo de contribuyente IIBB"
+					},
+					"custentity_3k_ar_email_facturacion": {
+						"type": "string",
+						"description": "Email utilizado para el envío de transacciones autorizadas por el cliente, como facturas y notas de crédito"
 					},
 					"vatregnumber": {
 						"type": "string",

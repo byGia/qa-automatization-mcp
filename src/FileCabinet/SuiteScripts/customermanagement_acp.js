@@ -126,6 +126,14 @@ define(['N/record', 'N/query', 'N/log'], function (record, query, log) {
 					isDynamic: true,
 				});
 
+				/* // Ensure a language is set to avoid REST header language issues
+				if (!params.language) {
+					customerRecord.setValue({
+						fieldId: 'language',
+						value: 'en',
+					});
+				} */
+
 				Object.keys(params).forEach(function (key) {
 					if (params[key]) {
 						customerRecord.setValue({
